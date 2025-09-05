@@ -1,0 +1,14 @@
+{
+  "name": "Know Your Rights Cards",
+  "description": "Know Your Rights Cards is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://6d3be06a-3150-4c28-84ef-3e493be3f9d1.vercel.app",
+  "properties": {
+    "app": {
+      "name": "Know Your Rights Cards",
+      "description": "Know Your Rights Cards is a Base Mini App built with Zara.",
+      "url": "https://6d3be06a-3150-4c28-84ef-3e493be3f9d1.vercel.app",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}
