@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, useRef, useEffect } from 'react';
-import { AlertTriangle, Phone, Record, Square, Share2, MapPin } from 'lucide-react';
+import { AlertTriangle, Phone, Circle, Square, Share2, MapPin } from 'lucide-react';
 import { Card } from './Card';
 import { Button } from './Button';
 import { ButtonGroup } from './ButtonGroup';
@@ -182,7 +182,7 @@ export function EmergencyTools() {
                   onClick={startRecording}
                   className="flex items-center space-x-2"
                 >
-                  <Record className="h-5 w-5" />
+                  <Circle className="h-5 w-5" />
                   <span>Start Recording</span>
                 </Button>
               ) : (
